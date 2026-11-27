@@ -164,6 +164,8 @@ body {
 
 .container {
   padding-inline: 15px;
+  padding: 10rem;
+
 }
 
 .container .margin {
