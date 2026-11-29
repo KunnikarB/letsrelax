@@ -531,3 +531,218 @@ document.querySelectorAll('.gallery-slider').forEach((slider) => {
 });
 
 
+
+
+/* =========================================
+   BILINGUAL FAQ - ENGLISH / SWEDISH
+========================================= */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  const faqList = document.getElementById('faq-list');
+
+  if (!faqList) return;
+
+  // Detect website language from URL
+  const isSwedish = window.location.pathname
+    .toLowerCase()
+    .startsWith('/sv');
+
+  const translations = {
+    en: {
+      subtitle: 'WE ARE HERE FOR YOU',
+      title: 'Frequently Asked Questions',
+      intro: 'Find answers to common questions before your visit.',
+      contactTitle: 'Have more questions?',
+      contactText: 'Feel free to contact us. We are happy to help!',
+      contactButton: 'Contact us',
+      contactUrl: '/en/contact',
+
+      questions: [
+        {
+          q: 'How do I book a treatment?',
+          a: 'You can easily book your treatment online through our booking system. Choose your treatment, preferred date and time, and complete your booking.',
+        },
+        {
+          q: 'How do I pay?',
+          a: 'Payment is made when booking through our online booking system. Your appointment is confirmed once your booking and payment have been completed.',
+        },
+        {
+          q: 'Can I cancel my appointment?',
+          a: 'You can cancel your appointment free of charge up to 24 hours before your scheduled treatment. Cancellations made less than 24 hours before the appointment are subject to our cancellation terms.',
+        },
+        {
+          q: 'How can I cancel my appointment?',
+          a: 'If you booked through Boka.se, you can cancel your appointment directly on Boka.se by entering the cancellation code provided with your booking. Our cancellation policy applies. If you booked using Epassi, please contact us for assistance.',
+        },
+        {
+          q: 'Can I reschedule my appointment?',
+          a: 'Yes! Please contact us at least 24 hours before your scheduled appointment. Rescheduling is subject to availability.',
+        },
+        {
+          q: 'What happens if I do not show up?',
+          a: 'If you do not attend your scheduled appointment without cancelling in advance, our cancellation terms apply.',
+        },
+        {
+          q: 'When should I arrive?',
+          a: 'We recommend arriving approximately 5 minutes before your appointment so you can relax and prepare for your treatment.',
+        },
+        {
+          q: 'Do I need to prepare for my massage?',
+          a: 'No special preparation is needed. Please wear comfortable clothing and let your therapist know if you have any preferences or requests.',
+        },
+        {
+          q: 'Can I purchase a gift card online?',
+          a: 'Yes! You can purchase a gift card directly through our online booking page. Choose your preferred amount and enter the recipient’s details. The gift card is delivered by email and is valid for 12 months.',
+          link: 'https://boka.se/kbwellnessstudio/gift-card',
+          linkText: 'Buy a gift card',
+        },
+      ],
+    },
+
+    sv: {
+      subtitle: 'VI FINNS HÄR FÖR DIG',
+      title: 'Vanliga frågor',
+      intro: 'Här hittar du svar på vanliga frågor inför ditt besök.',
+      contactTitle: 'Har du fler frågor?',
+      contactText: 'Tveka inte att kontakta oss. Vi hjälper dig gärna!',
+      contactButton: 'Kontakta oss',
+      contactUrl: '/sv/kontakt',
+
+      questions: [
+        {
+          q: 'Hur bokar jag en behandling?',
+          a: 'Du bokar enkelt din behandling online via vårt bokningssystem. Välj behandling, önskat datum och tid och slutför din bokning.',
+        },
+        {
+          q: 'Hur betalar jag?',
+          a: 'Betalning sker i samband med bokningen via vårt bokningssystem. Din tid bekräftas när bokningen och betalningen är genomförda.',
+        },
+        {
+          q: 'Kan jag avboka min behandling?',
+          a: 'Du kan avboka din behandling kostnadsfritt senast 24 timmar före din bokade tid. Vid avbokning senare än 24 timmar före behandlingen gäller våra avbokningsvillkor.',
+        },
+        {
+          q: 'Hur avbokar jag min behandling?',
+          a: 'Om du har bokat via Boka.se kan du själv avboka din tid direkt på Boka.se genom att ange avbokningskoden som du fick vid bokningen. Våra avbokningsvillkor gäller. Om du har bokat med Epassi, vänligen kontakta oss för hjälp med avbokningen.',
+        },
+        {
+          q: 'Kan jag omboka min tid?',
+          a: 'Ja! Kontakta oss minst 24 timmar före din bokade tid. Ombokning sker i mån av tillgänglighet.',
+        },
+        {
+          q: 'Vad händer om jag inte kommer till min bokade tid?',
+          a: 'Om du uteblir från din bokade behandling utan att avboka i förväg gäller våra avbokningsvillkor.',
+        },
+        {
+          q: 'När bör jag komma till min behandling?',
+          a: 'Vi rekommenderar att du kommer cirka 5 minuter före din bokade tid så att du kan landa och förbereda dig i lugn och ro.',
+        },
+        {
+          q: 'Behöver jag förbereda mig inför massagen?',
+          a: 'Du behöver inte förbereda något särskilt. Kom gärna i bekväma kläder och berätta för din terapeut om du har några önskemål.',
+        },
+        {
+          q: 'Kan jag köpa presentkort online?',
+          a: 'Ja! Du kan köpa presentkort direkt via vår onlinebokning. Välj önskat belopp och fyll i mottagarens uppgifter. Presentkortet levereras via e-post och är giltigt i 12 månader.',
+          link: 'https://boka.se/kbwellnessstudio/gift-card',
+          linkText: 'Köp presentkort',
+        },
+      ],
+    },
+  };
+
+  const lang = isSwedish ? translations.sv : translations.en;
+
+  // Update headings
+  document.getElementById('faq-subtitle').textContent = lang.subtitle;
+  document.getElementById('faq-title').textContent = lang.title;
+  document.getElementById('faq-intro').textContent = lang.intro;
+
+  // Update contact section
+  document.getElementById('faq-contact-title').textContent = lang.contactTitle;
+  document.getElementById('faq-contact-text').textContent = lang.contactText;
+
+  const contactButton = document.getElementById('faq-contact-button');
+  contactButton.textContent = lang.contactButton;
+  contactButton.href = lang.contactUrl;
+
+  // Create FAQ questions
+  faqList.innerHTML = '';
+
+  lang.questions.forEach(function (item, index) {
+
+    const faqItem = document.createElement('div');
+    faqItem.className = 'faq-item';
+
+    const button = document.createElement('button');
+    button.className = 'faq-question';
+    button.type = 'button';
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-controls', `faq-answer-${index}`);
+
+    const questionText = document.createElement('span');
+    questionText.textContent = item.q;
+
+    const icon = document.createElement('span');
+    icon.className = 'faq-icon';
+    icon.textContent = '+';
+    icon.setAttribute('aria-hidden', 'true');
+
+    button.appendChild(questionText);
+    button.appendChild(icon);
+
+    const answer = document.createElement('div');
+    answer.className = 'faq-answer';
+    answer.id = `faq-answer-${index}`;
+
+    const paragraph = document.createElement('p');
+    paragraph.textContent = item.a;
+
+    if (item.link) {
+      const link = document.createElement('a');
+
+      link.href = item.link;
+      link.textContent = item.linkText;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+
+      link.className = 'faq-answer-link';
+
+      answer.appendChild(paragraph);
+      answer.appendChild(link);
+    } else {
+      answer.appendChild(paragraph);
+    }
+
+    button.addEventListener('click', function () {
+
+      const isOpen = faqItem.classList.contains('active');
+
+      // Close other questions
+      faqList.querySelectorAll('.faq-item').forEach(function (other) {
+        other.classList.remove('active');
+
+        other.querySelector('.faq-answer').style.maxHeight = null;
+
+        other.querySelector('.faq-question')
+          .setAttribute('aria-expanded', 'false');
+      });
+
+      // Open selected question
+      if (!isOpen) {
+        faqItem.classList.add('active');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        button.setAttribute('aria-expanded', 'true');
+      }
+
+    });
+
+    faqItem.appendChild(button);
+    faqItem.appendChild(answer);
+
+    faqList.appendChild(faqItem);
+
+  });
+
+});

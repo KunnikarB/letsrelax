@@ -59,7 +59,7 @@
 
   <link
     rel="shortcut icon"
-    href="../favIcon-relax.webp"
+    href="../favicon-wellness.png"
     type="image/webp">
 
   <!-- 
@@ -80,7 +80,7 @@
   <header class="header" data-header>
     <div class="container bg-dark">
       <a target="_blank" href="https://boka.se/kbwellnessstudio" class="logo">
-        <img src="../assets/images/class-yoga-massage.png" width="98" height="98" alt="yoga logo">
+        <img src="../assets/images/wellness-studio.png" width="98" height="98" alt="Let's relax KB Wellness Studio Logo">
         <span class="span">Book Now 🌿</span>
       </a>
 
@@ -730,15 +730,17 @@
 
   <!--- #FOOTER-->
 
-  <footer class="footer">
+ <footer class="footer">
 
     <div class="section footer-top has-bg-image">
       <div class="container">
 
         <div class="footer-brand">
-           <img class="footer-wellness" src="../assets/images/wellness-studio.png" width="100" height="100" loading="lazy" alt="logo">
-          <br>
+
+           <img class="footer-wellness" src="../assets/images/wellness-studio.png" width="100" height="100" loading="lazy" alt="KB Wellness Studio logo">
+          
           <div class="wrapper">
+
             <img class="kb-logo" src="../assets/images/footer-clock.webp" width="34" height="34" loading="lazy" alt="Clock">
 
             <ul class="footer-brand-list">
@@ -747,16 +749,30 @@
                 <p class="footer-brand-title">Monday - Saturday</p>
 
                 <p>08:00 - 20:00</p>
-              </li>
-
-              <li>
                 <p class="footer-brand-title">Sunday: Closed</p>
               </li>
-
-            </ul>
-            
+            </ul>        
           </div>
-          <br>
+      
+          <div class="wrapper">
+            <a href="/en/fitness.html"
+              class="logo"
+            >
+              <ion-icon name="barbell-sharp" aria-hidden="true"></ion-icon>
+              <span class="span">F.I.T</span>
+            </a>
+
+          </div>
+          <div class="wrapper">
+            <a href="/en/wellness.html"
+              class="logo"
+            >
+              <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+              <span class="span">Wellness</span>
+            </a>
+
+          </div>
+          
           <a href="https://www.myguidestockholm.com/wellness/let-s-relax-best-massage-stockholm" target="_blank"><img src="https://images.myguide-cdn.com/badges/v2/stockholm-light.png" alt="Let's Relax - Best Massage Stockholm on My Guide Stockholm" width="180" height="56"></a>
         </div>
 
@@ -779,17 +795,19 @@
           </li>
 
           <li>
-            <a href="fitness.html" class="footer-link">F.I.T</a>
-          </li>
-
-          <li>
-            <a href="wellness.html" class="footer-link">Wellness</a>
-          </li>
-
-          <li>
             <a href="contact.html" class="footer-link">Contact</a>
           </li>
 
+          <li>
+            <a href="terms.html" class="footer-link">Terms & Conditions </a>
+          </li>
+
+          <li>
+            <a href="privacy.html" class="footer-link">Privacy Policy </a>
+          </li>
+          <li>
+            <a href="cancellation.html" class="footer-link">Cancellation Policy</a>
+          </li>
         </ul>
 
         <ul class="footer-list">
@@ -811,30 +829,30 @@
       rel="noopener noreferrer"
       aria-label="Find KB Wellness Studio on Google Maps"
     >
-      Let's Relax! <br>
-      KB Wellness Studio – Luntmakargatan 15,
-      Inside Ako Beauty, Stockholm
+      Luntmakargatan 15,<br>
+    Inside Ako Beauty,<br>
+    Stockholm, Sweden
     </a>
   </address>
           </li>
 
           <li class="footer-list-item">
-            <div class="icon">
-            <a href="https://wa.me/46700728686" class="footer-link" aria-label="Chat with KB Wellness Studio on WhatsApp" target="_blank">
+            <span class="icon">
+            <a href="https://wa.me/46700728686" class="footer-link" aria-label="Chat with me on WhatsApp" target="_blank">
               <ion-icon name="logo-whatsapp" aria-hidden="true">
               </ion-icon>
-            </div>
-             Chat with me on WhatsApp
+            </span>
+             WhatsApp
             </a>           
           </li>
 
           <li class="footer-list-item">
             <div class="icon">
-              <a href="mailto:kbwellnessstudio@gmail.com" class="footer-link" aria-label="email">
+              <a href="mailto:kbwellnessstudio@gmail.com" class="footer-link" aria-label="Email me">
                 <ion-icon name="mail" aria-hidden="true">
                 </ion-icon>
             </div>
-              kbwellnessstudio@gmail.com
+              Email 
               </a>
           </li>
         </ul>
@@ -865,20 +883,24 @@
             </a>
             <p>Linkedin</p>
           </li>
+          
         </ul>  
       </div>
     </div>
 
     <div class="footer-bottom">
+          
         <p class="copyright">
           <span class="nowrap"> &copy;
             <time id="year"> </time>
           </span>
-          <span class="nowrap"> KB Wellness Studio </span> | All Rights Reserved
-        </p>    
+          <span class="nowrap"> Let's Relax | KB Wellness Studio </span> | All Rights Reserved
+        </p>  
+     
     </div>
     <br>
   </footer>
+
 
   <!--- #BACK TO TOP-->
 
@@ -893,6 +915,257 @@
   <!--- ionicon link-->
   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+<!-- cookie banner and Google Analytics -->
+<style>
+  #kb-cookie-banner {
+    position: fixed;
+    bottom: 18px;
+    left: 18px;
+    right: 18px;
+    z-index: 99999;
+    max-width: 650px;
+    margin: auto;
+    padding: 22px;
+    background: #fffdf7;
+    color: #26352c;
+    border: 1px solid #d8dfd5;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,.16);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+  }
+
+  #kb-cookie-banner h2 {
+    margin: 0 0 8px;
+    font-size: 19px;
+  }
+
+  #kb-cookie-banner p {
+    margin: 0 0 14px;
+    font-size: 14px;
+  }
+
+  #kb-cookie-banner button {
+    padding: 10px 15px;
+    margin: 4px 4px 4px 0;
+    border: 1px solid #526b55;
+    border-radius: 7px;
+    background: white;
+    color: #26352c;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  #kb-cookie-banner button.primary {
+    background: #526b55;
+    color: white;
+  }
+
+  #kb-cookie-banner a {
+    color: #526b55;
+  }
+
+  #kb-cookie-settings {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #ddd;
+  }
+
+  #kb-cookie-settings label {
+    display: block;
+    margin: 10px 0;
+    font-size: 14px;
+  }
+
+  #kb-cookie-reopen {
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    z-index: 99998;
+    padding: 9px 13px;
+    border: 1px solid #526b55;
+    border-radius: 7px;
+    background: #fffdf7;
+    color: #26352c;
+    cursor: pointer;
+    font-size: 13px;
+  }
+
+  [hidden] { display: none !important; }
+</style>
+
+<div id="kb-cookie-banner" role="dialog" aria-label="Cookie preferences" hidden>
+  <h2 id="kb-cookie-title">Your privacy matters</h2>
+  <p id="kb-cookie-description">
+    I use necessary website storage to make this website work.
+    With your permission, I also use Google Analytics to understand
+    how visitors use my website. You can accept or reject analytics
+    cookies, and change your choice later.
+    <a href="privacy.html">Privacy policy</a>.
+  </p>
+
+  <button class="primary" id="kb-cookie-accept">Accept all</button>
+  <button id="kb-cookie-reject">Reject non-essential</button>
+  <button id="kb-cookie-manage">Cookie settings</button>
+
+  <div id="kb-cookie-settings" hidden>
+    <label>
+      <input type="checkbox" checked disabled>
+      Necessary storage – always active
+    </label>
+    <label>
+      <input type="checkbox" id="kb-analytics-choice">
+      Google Analytics – help me understand website visits
+    </label>
+    <button class="primary" id="kb-cookie-save">Save my choice</button>
+  </div>
+</div>
+
+<button id="kb-cookie-reopen" hidden>Cookie settings</button>
+
+<script>
+(function () {
+  const MEASUREMENT_ID = 'G-EMPD4KV0MK';
+  const STORAGE_KEY = 'kbws_cookie_choice_v1';
+  const EXPIRY_DAYS = 180;
+
+  const isSwedish = window.location.pathname.startsWith('/sv/');
+
+  const banner = document.getElementById('kb-cookie-banner');
+  const settings = document.getElementById('kb-cookie-settings');
+  const analyticsCheckbox = document.getElementById('kb-analytics-choice');
+  const reopenButton = document.getElementById('kb-cookie-reopen');
+
+  // Set Google consent defaults before loading any Google tag.
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () {
+    window.dataLayer.push(arguments);
+  };
+
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+
+  let googleLoaded = false;
+
+  function loadGoogleAnalytics() {
+    if (googleLoaded) return;
+    googleLoaded = true;
+
+    const script = document.createElement('script');
+    script.async = true;
+    script.src =
+      'https://www.googletagmanager.com/gtag/js?id=' + MEASUREMENT_ID;
+    document.head.appendChild(script);
+
+    gtag('js', new Date());
+    gtag('config', MEASUREMENT_ID);
+  }
+
+  function updateGoogleConsent(allowed) {
+    gtag('consent', 'update', {
+      analytics_storage: allowed ? 'granted' : 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+
+    if (allowed) loadGoogleAnalytics();
+  }
+
+  function readChoice() {
+    try {
+      const choice = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (!choice || !choice.date) return null;
+
+      const age = Date.now() - choice.date;
+      if (age > EXPIRY_DAYS * 24 * 60 * 60 * 1000) return null;
+
+      return choice.analytics === true;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function saveChoice(allowed) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      analytics: allowed,
+      date: Date.now()
+    }));
+
+    updateGoogleConsent(allowed);
+    banner.hidden = true;
+    settings.hidden = true;
+    reopenButton.hidden = false;
+  }
+
+  function showBanner() {
+    banner.hidden = false;
+    reopenButton.hidden = true;
+  }
+
+  // Set the language based on the /en/ or /sv/ folder.
+  if (isSwedish) {
+    document.getElementById('kb-cookie-title').textContent =
+      'Din integritet är viktig';
+    document.getElementById('kb-cookie-description').innerHTML =
+      'Jag använder nödvändig lagring för att webbplatsen ska fungera. ' +
+      'Med ditt tillstånd använder jag även Google Analytics för att förstå ' +
+      'hur besökare använder min webbplats. Du kan acceptera eller neka ' +
+      'analys och ändra ditt val senare. ' +
+      '<a href="privacy.html">Integritetspolicy</a>.';
+
+    document.getElementById('kb-cookie-accept').textContent = 'Acceptera alla';
+    document.getElementById('kb-cookie-reject').textContent = 'Neka icke-nödvändiga';
+    document.getElementById('kb-cookie-manage').textContent = 'Cookie-inställningar';
+    document.getElementById('kb-cookie-save').textContent = 'Spara mitt val';
+    document.getElementById('kb-cookie-reopen').textContent = 'Cookie-inställningar';
+    document.getElementById('kb-analytics-choice').parentElement.lastChild.textContent =
+      ' Google Analytics – hjälper mig förstå webbplatsbesök';
+    document.getElementById('kb-cookie-settings').firstElementChild.lastChild.textContent =
+      ' Nödvändig lagring – alltid aktiv';
+  }
+
+  const savedChoice = readChoice();
+
+  if (savedChoice === true) {
+    updateGoogleConsent(true);
+    reopenButton.hidden = false;
+  } else if (savedChoice === false) {
+    reopenButton.hidden = false;
+  } else {
+    showBanner();
+  }
+
+  document.getElementById('kb-cookie-accept').addEventListener('click', function () {
+    saveChoice(true);
+  });
+
+  document.getElementById('kb-cookie-reject').addEventListener('click', function () {
+    saveChoice(false);
+  });
+
+  document.getElementById('kb-cookie-manage').addEventListener('click', function () {
+    analyticsCheckbox.checked = false;
+    settings.hidden = false;
+  });
+
+  document.getElementById('kb-cookie-save').addEventListener('click', function () {
+    saveChoice(analyticsCheckbox.checked);
+  });
+
+  reopenButton.addEventListener('click', function () {
+    const currentChoice = readChoice();
+    analyticsCheckbox.checked = currentChoice === true;
+    showBanner();
+    settings.hidden = false;
+  });
+})();
+</script>
 
 </body>
 
