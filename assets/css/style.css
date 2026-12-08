@@ -130,6 +130,9 @@ body {
   font-size: 1.6rem;
   line-height: 1.6;
   border: 1px solid var(--green-btn);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 :focus-visible {
@@ -163,9 +166,11 @@ body {
 }
 
 .container {
-  padding-inline: 15px;
-  padding: 10rem;
-
+  width: 100%;
+  max-width: 1200px;
+  margin: 0;
+  padding-inline: 20px;
+  box-sizing: border-box;
 }
 
 .container .margin {
@@ -180,6 +185,7 @@ body {
 
 .section {
   padding-block: var(--section-padding);
+
 }
 
 .bg-back {
@@ -3615,7 +3621,7 @@ body {
 
 .gallery-heading h2 {
   color: var(--pink);
-  line-height: 1.7;
+  font-size: 2.5rem;
 }
 
 .gallery-slider {
@@ -3736,7 +3742,19 @@ body {
     height: 250px;
     object-fit: contain;
   }
+  .gallery-heading h2, .hero .hero-content .hero-subtitle  {
+    font-size: 1.8rem;
+  }
 
+}
+
+@media (max-width: 360px) {
+  .gallery-slide img {
+    height: 200px;
+  }
+  .gallery-heading h2, .hero .hero-content .hero-subtitle  {
+    font-size: 1.6rem;
+  }
 }
 
 /* Hero contact links */
@@ -4027,6 +4045,15 @@ body {
 ============================== */
 
 @media (max-width: 576px) {
+  .container {
+    max-width: 500px;
+    padding-inline: 15px;
+  }
+
+  .education-gallery .gallery-container .gallery-heading h2 {
+    font-size: 1.8rem;
+  }
+
   .footer-top .container {
     grid-template-columns: 1fr;
     gap: 35px;
@@ -4041,3 +4068,7 @@ body {
     margin-block-end: 20px;
   }
 }
+
+
+  
+
